@@ -1,0 +1,216 @@
+/* POSITION */
+.relative{
+  position: relative;
+}
+
+.absolute{
+  position: absolute;
+}
+
+.fixed{
+  position: fixed;
+}
+
+.f-body {
+  font-family: var(--font-body);
+}
+
+.f-spectral {
+  font-family: var(--font-spectral);
+}
+
+.color-white {
+  color: white;
+}
+
+/* DIMENSION */
+.w-full{
+  width: 100%;
+}
+
+.h-full{
+  height: 100%;
+}
+
+/* SHAPE */
+.rounded{
+  border-radius: 50%;
+}
+
+/* TEXT */
+.uppercase{
+  text-transform: uppercase;
+}
+
+.bold{
+  font-weight: bold;
+}
+
+.fw-normal{
+  font-weight: normal;
+}
+
+.black{
+  font-weight: 900;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-white {
+  color: white;
+}
+
+.block {
+  display: block;
+}
+
+/* FLEX LAYOUT */
+.flex{
+  display: flex;
+}
+
+.flex-wrap{
+  flex-wrap: wrap;
+}
+
+.flex-col{
+  flex-direction: column;
+}
+
+.items-center{
+  align-items: center;
+}
+
+.items-stretch{
+  align-items: stretch;
+}
+
+.items-start{
+  align-items: flex-start;
+}
+
+.items-end{
+  align-items: flex-end;
+}
+
+.justify-center{
+  justify-content: center;
+}
+
+.justify-start{
+  justify-content: flex-start;
+}
+
+.justify-end{
+  justify-content: flex-end;
+}
+
+.justify-around{
+  justify-content: space-around;
+}
+
+.justify-between{
+  justify-content: space-between;
+}
+
+.align-center {
+  align-self: center;
+}
+
+.align-end {
+  align-self: flex-end;
+}
+
+
+.mx-auto {
+  margin: 0 auto;
+}
+
+.ml-auto {
+  margin-left: auto;
+}
+
+.mr-auto {
+  margin-right: auto;
+}
+
+.z-index {
+  z-index: 1;
+}
+
+.o-hidden {
+  overflow: hidden;
+}
+
+.br-20 {
+  border-radius: 20px;
+}
+.br-18 {
+  border-radius: 18px;
+}
+
+.fit-cover {
+  object-fit: cover;
+}
+
+.pt-none {
+  pointer-events: none !important;
+}
+
+// .f-title {
+//   font-size: var(--title);
+// }
+
+// .f-text {
+//   font-size: var(--text);
+// }
+
+// .f-lil {
+//   font-family: var(--font-name-lil);
+// }
+
+// .f-lineal {
+//   font-family: var(--font-name-lineal);
+// }
+
+// .f-pana {
+//   font-family: var(--font-name-pana);
+// }
+
+// .f-100 {
+//   font-variation-settings: 'wght' 100;
+// }
+
+// .f-200 {
+//   font-variation-settings: 'wght' 200;
+// }
+
+// .f-300 {
+//   font-variation-settings: 'wght' 300;
+// }
+
+// .f-400 {
+//   font-variation-settings: 'wght' 400;
+// }
+
+// .f-500 {
+//   font-variation-settings: 'wght' 500;
+// }
+
+// .f-600 {
+//   font-variation-settings: 'wght' 600;
+// }
+
+// .f-700 {
+//   font-variation-settings: 'wght' 700;
+// }
+
+// .f-800 {
+//   font-variation-settings: 'wght' 800;
+// }
+
+// .f-900 {
+//   font-variation-settings: 'wght' 900;
+// }

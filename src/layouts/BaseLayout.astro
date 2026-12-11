@@ -1,0 +1,78 @@
+---
+const { title = 'Boiler Astro' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/gif" href="/bird.gif" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover"
+    />
+    <title>{title}</title>
+    <!-- The stylesheet arrives with main.js: until then only the preloader shows.
+         Values copied from _designs-tokens.scss (black, white, z preloader).
+         is:inline keeps Astro from scoping or bundling it. -->
+    <style is:inline>
+      body {
+        visibility: hidden;
+      }
+
+      html.css-ready body {
+        visibility: visible;
+      }
+
+      #preloader {
+        visibility: visible;
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+      }
+
+      #preloader .preloader__counter {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        font-family: monospace;
+        font-size: 1.5rem;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0.05em;
+        color: #fff;
+      }
+
+      #preloader .preloader__bg {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        margin: 0;
+        background: #181a1f;
+      }
+    </style>
+  </head>
+  <body>
+    <aside id="preloader">
+      <p class="preloader__counter">000</p>
+      <figure class="preloader__bg"></figure>
+    </aside>
+
+    <main class="content wrapper">
+      <div class="content-scroll">
+        <slot />
+      </div>
+    </main>
+
+    <canvas id="webgl"></canvas>
+    <div class="background"></div>
+
+    <!-- Astro bundles this as a module. Keep logic in .js: ifdef skips .astro scripts. -->
+    <script>
+      import '../js/main.js';
+    </script>
+  </body>
+</html>

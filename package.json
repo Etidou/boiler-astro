@@ -1,0 +1,33 @@
+{
+	"name": "boiler-astro",
+	"private": true,
+	"version": "1.0.0",
+	"type": "module",
+	"engines": {
+		"node": ">=22.23.4"
+	},
+	"scripts": {
+		"dev": "astro dev --mode dev",
+		"build": "astro build --mode prod",
+		"build:preprod": "astro build --mode preprod",
+		"preview": "astro preview",
+		"deploy": "netlify init && npm run build && netlify deploy --prod"
+	},
+	"devDependencies": {
+		"glob": "^11.0.0",
+		"netlify-cli": "^17.16.1",
+		"sass": "^1.70.0"
+	},
+	"dependencies": {
+		"astro": "^7.4.14",
+		"@tweakpane/plugin-essentials": "^0.2.1",
+		"gsap": "^3.12.7",
+		"lenis": "^1.2.3",
+		"matter-js": "github:liabru/matter-js#runner-2",
+		"poly-decomp": "^0.3.0",
+		"three": "^0.187.0",
+		"throttle-debounce": "^5.0.2",
+		"tweakpane": "^4.0.3",
+		"tweakpane-plugin-file-import": "^1.0.1"
+	}
+}

@@ -1,0 +1,18 @@
+// CSS custom properties consumed by utils/debug/Grid.js
+:root {
+  --column-count: 4;
+  --gutter: 16px;
+  --grid-margin: 20px;
+
+  @media (min-width: 768px) {
+    --column-count: 6;
+    --gutter: 20px;
+    --grid-margin: 30px;
+  }
+
+  @media (min-width: 1024px) {
+    --column-count: 8;
+    --gutter: 24px;
+    --grid-margin: 60px;
+  }
+}

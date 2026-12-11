@@ -1,0 +1,94 @@
+@use '../base/_mixins-fluid' as mixins;
+@use '../base/_getters' as vars;
+@use '../base/mixins' as shared;
+
+body {
+  @include mixins.fluidSize("text", (
+    vars.bp(s): 16px,
+    vars.bp(lg): 18px,
+    vars.bp(xl): 20px
+  ));
+
+  @include mixins.fluidSize("title", (
+    vars.bp(s): 32px,
+    vars.bp(lg): 56px,
+    vars.bp(xl): 80px
+  ));
+
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  font-size: var(--text);
+  color: white;
+
+  h1 {
+    font-size: var(--title);
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.tp-dfwv{
+  width: 276px !important;
+  z-index: 5;
+}
+
+canvas {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.background {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+}
+
+.touch-gui {
+  position: fixed;
+  bottom: 5px;
+  left: 5px;
+  z-index: 5;
+  display: none;
+
+  @include shared.touch() {
+    display: block;
+  }
+}
+
+.wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: calc(var(--vh, 1vh) * 100);
+  overflow: hidden;
+  scroll-behavior: auto;
+  overflow-y: scroll;
+  overscroll-behavior-y: none;
+  height: 100svh;
+  pointer-events: all;
+  
+  scrollbar-width: none; // pour Firefox
+  -ms-overflow-style: none; // pour IE et Edge
+  
+  &::-webkit-scrollbar {
+    display: none; // pour Chrome, Safari
+  }
+}
+
+
+.content-scroll {
+  position: relative;
+  min-height: calc(var(--vh, 1vh) * 100);
+  width: 100%;
+  overscroll-behavior-y: contain;
+  z-index: 30;
+}

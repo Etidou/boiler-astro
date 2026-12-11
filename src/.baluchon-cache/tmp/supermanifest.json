@@ -1,0 +1,9 @@
+{
+  "bird-sprites": {
+    "type": "texturePacker",
+    "files": {
+      "bird-sprites/sprites.png": "b/09c4f2d58dac.ktx2",
+      "atlas.json": "b/6463e976615f.json"
+    }
+  }
+}
